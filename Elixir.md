@@ -37,17 +37,18 @@ Elixir uses `hex`, the package manager for Erlang VM to manage its dependencies.
 
 Here a quick workaround I found is to find the right package/version manually
 
-1/ Install hex if not already done
+**1/ Install hex if not already done**
 ```shell
 mix local.hex
 ```
 
-2/ Search for the package
+**2/ Search for the package**
 ```shell
 mix hex.search plug
 ```
 
-output
+> output
+
 ```
 Package                          Version       URL
 plug                             1.4.3         https://hex.pm/packages/plug
@@ -58,7 +59,7 @@ honeybadger                      0.6.3         https://hex.pm/packages/honeybadg
 [...]
 ```
 
-3/ add manually in your `mix.exs` inside the `deps` method as usual
+**3/ add manually in your `mix.exs` inside the `deps` method as usual**
 ```elixir
       {:plug, "~> 1.4.3"},
 ```
