@@ -1,5 +1,3 @@
-# Katalyst
-
 Katalyst is an API server application aimed to cover all the needs for modern mobile and web applications.
 It is also provided as an educational development project for everyone interested in building Elixir Projects/Apps, the right way.
 
